@@ -1,0 +1,5 @@
+# My first Rix program
+name = "World"
+age = 25
+pi = 3.14159
+active = true
